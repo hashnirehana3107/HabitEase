@@ -1,0 +1,12 @@
+<resources>
+
+    <string name="app_name">HabitEase</string>
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="App_Name">HabitEase</string>
+    <string name="App_name_in_splash">HabitEase</string>
+    <string name="onboarding1_subtext">Monitor your daily routines, emotions, and water intake to promote a healthy and well-balanced lifestyle.</string>
+    <string name="next">Next</string>
+    <string name="onboarding2_text">Stay motivated, build lasting streaks, and see your improvement increase with each passing day.</string>
+    <string name="onboarding3_text">Graphs and widgets offer an easy snapshot of your wellness journey, helping you stay inspired and focused on your goals.</string>
+
+</resources>
